@@ -1,0 +1,8 @@
+com/example/qatesting/product/ProductResponse.class
+com/example/qatesting/product/ProductService.class
+com/example/qatesting/product/Product.class
+com/example/qatesting/product/ProductRepository.class
+com/example/qatesting/QaTestingApplication.class
+com/example/qatesting/product/ProductController.class
+com/example/qatesting/product/ProductRequest.class
+com/example/qatesting/calculator/Calculator.class

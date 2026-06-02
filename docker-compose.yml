@@ -1,0 +1,28 @@
+services:
+
+  postgres:
+    image: postgres:18.1
+    container_name: qa-testing-postgres
+
+    environment:
+      POSTGRES_DB: qa_products_db
+      POSTGRES_USER: qa_user
+      POSTGRES_PASSWORD: qa_password
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U qa_user -d qa_products_db" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+    driver: local

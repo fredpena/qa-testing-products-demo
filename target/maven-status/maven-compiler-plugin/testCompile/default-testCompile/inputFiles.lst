@@ -1,0 +1,10 @@
+/Users/fredpena/Development/PUCMM/qa-testing-products-demo/src/test/java/com/example/qatesting/calculator/CalculatorTDDTest.java
+/Users/fredpena/Development/PUCMM/qa-testing-products-demo/src/test/java/com/example/qatesting/calculator/CalculatorTest.java
+/Users/fredpena/Development/PUCMM/qa-testing-products-demo/src/test/java/com/example/qatesting/cucumber/CucumberSpringConfiguration.java
+/Users/fredpena/Development/PUCMM/qa-testing-products-demo/src/test/java/com/example/qatesting/cucumber/CucumberTest.java
+/Users/fredpena/Development/PUCMM/qa-testing-products-demo/src/test/java/com/example/qatesting/cucumber/ProductoStepDefinitions.java
+/Users/fredpena/Development/PUCMM/qa-testing-products-demo/src/test/java/com/example/qatesting/product/ProductControllerIntegrationTest.java
+/Users/fredpena/Development/PUCMM/qa-testing-products-demo/src/test/java/com/example/qatesting/product/ProductControllerTest.java
+/Users/fredpena/Development/PUCMM/qa-testing-products-demo/src/test/java/com/example/qatesting/product/ProductRepositoryIntegrationTest.java
+/Users/fredpena/Development/PUCMM/qa-testing-products-demo/src/test/java/com/example/qatesting/product/ProductRepositoryTestcontainersTest.java
+/Users/fredpena/Development/PUCMM/qa-testing-products-demo/src/test/java/com/example/qatesting/product/ProductServiceTest.java
